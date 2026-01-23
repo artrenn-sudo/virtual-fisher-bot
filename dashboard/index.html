@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AFB - Fishing Statistics Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>AFB <span>Fishing Dashboard</span></h1>
+            <div id="status" class="status-badge">Live Updates</div>
+        </header>
+
+        <div class="time-info">
+            <span id="start-time">Started: --:--:--</span>
+            <span id="running-time">Running: 0h 0m</span>
+        </div>
+
+        <div class="stats-grid">
+            <div class="card glass">
+                <h3>Trips</h3>
+                <p id="trips">0</p>
+            </div>
+            <div class="card glass">
+                <h3>Total Fish</h3>
+                <p id="total-fish">0</p>
+            </div>
+            <div class="card glass">
+                <h3>Total Crates</h3>
+                <p id="total-crates">0</p>
+            </div>
+            <div class="card glass">
+                <h3>Total XP</h3>
+                <p id="total-xp">0</p>
+            </div>
+            <div class="card glass">
+                <h3>Total Cash</h3>
+                <p id="total-money">$0</p>
+            </div>
+            <div class="card glass">
+                <h3>Last Update</h3>
+                <p id="last-update">--:--:--</p>
+            </div>
+        </div>
+
+        <div class="chart-container glass">
+            <h3>Fish per Trip</h3>
+            <canvas id="fishChart"></canvas>
+        </div>
+
+        <div class="chart-container glass">
+            <h3>XP per Trip</h3>
+            <canvas id="xpChart"></canvas>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
